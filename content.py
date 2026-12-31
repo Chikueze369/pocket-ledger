@@ -1,9 +1,8 @@
 # EDIT THIS FILE to update the site. Each entry: (file name, menu label, emoji, title, search description, HTML text)
 SITE="Pocket Ledger"
 EMAIL="samuelelieen33@gmail.com"
-ADSENSE=ADSENSE = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2022747150696231"
-     crossorigin="anonymous"></script>"""
-  # paste your AdSense <script> tag between the quotes
+PUB_ID=""   # your AdSense publisher ID, like pub-1234567890123456
+ADSENSE=""  # paste your AdSense <script> tag between the quotes
 PAGES=[
 ("online-jobs","AI work","🤖","AI training jobs in 2027: how to start safely","How AI training and data labelling work pays, how to apply and what scams to avoid.",
 "<p>Companies pay people to rate AI answers, label data, record speech or check facts. Languages and subject knowledge help.</p><h2>Start</h2><ul><li>Apply only through a company’s official site.</li><li>Expect tests, and uneven or paused work.</li><li>Track real pay per hour, including unpaid tests.</li></ul><h2>Red flag</h2><p>Never pay to unlock tasks. <a href='https://www.ftc.gov/scams'>Task scams</a> show fake earnings, then ask for deposits.</p>"),
